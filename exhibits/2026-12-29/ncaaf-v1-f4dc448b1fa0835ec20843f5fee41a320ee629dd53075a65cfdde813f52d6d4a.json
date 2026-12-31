@@ -1,0 +1,336 @@
+{
+  "kind": "bbmi-ncaaf-exhibit-dataset",
+  "schema_version": 1,
+  "publication_id": "ncaaf-v1-f4dc448b1fa0835ec20843f5fee41a320ee629dd53075a65cfdde813f52d6d4a",
+  "generated_at": "2026-12-31T15:13:24Z",
+  "as_of": "2026-12-31",
+  "weekly_pipeline": {
+    "week_of": "2026-12-29",
+    "season_week": 18,
+    "timezone": "America/Chicago",
+    "status": "complete",
+    "sp_plus": {
+      "root_table_sha256": "ad658be380780d315d14a44fdaa1b5a6706d440da1aec2baa6a85269b0e3cb34",
+      "latest_table_sha256": "ad658be380780d315d14a44fdaa1b5a6706d440da1aec2baa6a85269b0e3cb34",
+      "latest_commit": "14acac8b56ca6afe28dad51b68246d5837a05af9",
+      "rerun_status": "not_required",
+      "reason": "unchanged_values"
+    }
+  },
+  "source_commit": "14acac8b56ca6afe28dad51b68246d5837a05af9",
+  "model_version": "c35778bf960f43d64f1f0e33addd600c40b308f6e05a67e1a86b491dfe7457d8",
+  "sources": {
+    "rankings": {
+      "sha256_lf": "4cc8dfbb8d5b22db1fe1c958cde72cc747c7008a40d6127880a5c59482e9adbf",
+      "generated_at": "2026-12-31T15:13:12Z"
+    },
+    "season_sim": {
+      "sha256_lf": "2f150476d434bad9cb13668f005b0663bbb7da9cba736559f8c9a836b52b90be",
+      "generated_at": "2026-12-31T15:13:21Z"
+    },
+    "identities_sha256_lf": "bca7730e98d139cf0f4acf1f77f14c4684daab1171372daf9380cf1554b1675e"
+  },
+  "units": {
+    "probabilities": "percent_0_to_100",
+    "bbmi_score": "win_rate_0_to_1",
+    "bbmi_rating": "points",
+    "edges": "points"
+  },
+  "ranking_key": "bbmi_rank",
+  "rankings": [
+    {
+      "rank": 1,
+      "team_id": "bbmi:ncaaf:0036",
+      "team": "Georgia",
+      "record": "12-1",
+      "bbmi_rating": 38.54,
+      "bbmi_rating_display": "+38.5",
+      "bbmi_score": 0.9202,
+      "bbmi_score_display": ".920",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 2,
+      "team_id": "bbmi:ncaaf:0126",
+      "team": "Utah",
+      "record": "14-0",
+      "bbmi_rating": 31.05,
+      "bbmi_rating_display": "+31.1",
+      "bbmi_score": 0.9917,
+      "bbmi_score_display": ".992",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 3,
+      "team_id": "bbmi:ncaaf:0131",
+      "team": "Wake Forest",
+      "record": "12-1",
+      "bbmi_rating": 33.77,
+      "bbmi_rating_display": "+33.8",
+      "bbmi_score": 0.9073,
+      "bbmi_score_display": ".907",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 4,
+      "team_id": "bbmi:ncaaf:0083",
+      "team": "Notre Dame",
+      "record": "11-1",
+      "bbmi_rating": 33.63,
+      "bbmi_rating_display": "+33.6",
+      "bbmi_score": 0.9312,
+      "bbmi_score_display": ".931",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 5,
+      "team_id": "bbmi:ncaaf:0063",
+      "team": "Miami (FL)",
+      "record": "12-3",
+      "bbmi_rating": 31.59,
+      "bbmi_rating_display": "+31.6",
+      "bbmi_score": 0.9553,
+      "bbmi_score_display": ".955",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 6,
+      "team_id": "bbmi:ncaaf:0111",
+      "team": "Texas",
+      "record": "11-3",
+      "bbmi_rating": 29.47,
+      "bbmi_rating_display": "+29.5",
+      "bbmi_score": 0.9262,
+      "bbmi_score_display": ".926",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 7,
+      "team_id": "bbmi:ncaaf:0085",
+      "team": "Ohio State",
+      "record": "8-4",
+      "bbmi_rating": 30.43,
+      "bbmi_rating_display": "+30.4",
+      "bbmi_score": 0.7888,
+      "bbmi_score_display": ".789",
+      "make_cfp_pct": 0
+    },
+    {
+      "rank": 8,
+      "team_id": "bbmi:ncaaf:0011",
+      "team": "BYU",
+      "record": "11-2",
+      "bbmi_rating": 29.67,
+      "bbmi_rating_display": "+29.7",
+      "bbmi_score": 0.8466,
+      "bbmi_score_display": ".847",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 9,
+      "team_id": "bbmi:ncaaf:0043",
+      "team": "Indiana",
+      "record": "11-3",
+      "bbmi_rating": 28.72,
+      "bbmi_rating_display": "+28.7",
+      "bbmi_score": 0.8395,
+      "bbmi_score_display": ".840",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 10,
+      "team_id": "bbmi:ncaaf:0114",
+      "team": "Texas Tech",
+      "record": "11-3",
+      "bbmi_rating": 27.91,
+      "bbmi_rating_display": "+27.9",
+      "bbmi_score": 0.9129,
+      "bbmi_score_display": ".913",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 11,
+      "team_id": "bbmi:ncaaf:0003",
+      "team": "Alabama",
+      "record": "10-3",
+      "bbmi_rating": 28.65,
+      "bbmi_rating_display": "+28.6",
+      "bbmi_score": 0.838,
+      "bbmi_score_display": ".838",
+      "make_cfp_pct": 0
+    },
+    {
+      "rank": 12,
+      "team_id": "bbmi:ncaaf:0044",
+      "team": "Iowa",
+      "record": "11-2",
+      "bbmi_rating": 29.67,
+      "bbmi_rating_display": "+29.7",
+      "bbmi_score": 0.8477,
+      "bbmi_score_display": ".848",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 13,
+      "team_id": "bbmi:ncaaf:0123",
+      "team": "USC",
+      "record": "9-3",
+      "bbmi_rating": 28.44,
+      "bbmi_rating_display": "+28.4",
+      "bbmi_score": 0.849,
+      "bbmi_score_display": ".849",
+      "make_cfp_pct": 0
+    },
+    {
+      "rank": 14,
+      "team_id": "bbmi:ncaaf:0110",
+      "team": "Tennessee",
+      "record": "10-3",
+      "bbmi_rating": 31.04,
+      "bbmi_rating_display": "+31.0",
+      "bbmi_score": 0.8169,
+      "bbmi_score_display": ".817",
+      "make_cfp_pct": 100
+    },
+    {
+      "rank": 15,
+      "team_id": "bbmi:ncaaf:0089",
+      "team": "Ole Miss",
+      "record": "8-4",
+      "bbmi_rating": 27.35,
+      "bbmi_rating_display": "+27.4",
+      "bbmi_score": 0.7841,
+      "bbmi_score_display": ".784",
+      "make_cfp_pct": 0
+    }
+  ],
+  "playoff_teams": [
+    {
+      "seed": 1,
+      "team_id": "bbmi:ncaaf:0036",
+      "team": "Georgia",
+      "title_pct": 54.1
+    },
+    {
+      "seed": 2,
+      "team_id": "bbmi:ncaaf:0126",
+      "team": "Utah",
+      "title_pct": 10.7
+    },
+    {
+      "seed": 3,
+      "team_id": "bbmi:ncaaf:0083",
+      "team": "Notre Dame",
+      "title_pct": 15.6
+    },
+    {
+      "seed": 4,
+      "team_id": "bbmi:ncaaf:0131",
+      "team": "Wake Forest",
+      "title_pct": 13.5
+    },
+    {
+      "seed": 5,
+      "team_id": "bbmi:ncaaf:0111",
+      "team": "Texas",
+      "title_pct": 1.8
+    },
+    {
+      "seed": 6,
+      "team_id": "bbmi:ncaaf:0110",
+      "team": "Tennessee",
+      "title_pct": 0
+    },
+    {
+      "seed": 7,
+      "team_id": "bbmi:ncaaf:0063",
+      "team": "Miami (FL)",
+      "title_pct": 0
+    },
+    {
+      "seed": 8,
+      "team_id": "bbmi:ncaaf:0011",
+      "team": "BYU",
+      "title_pct": 1.7
+    },
+    {
+      "seed": 9,
+      "team_id": "bbmi:ncaaf:0043",
+      "team": "Indiana",
+      "title_pct": 0
+    },
+    {
+      "seed": 10,
+      "team_id": "bbmi:ncaaf:0114",
+      "team": "Texas Tech",
+      "title_pct": 0
+    },
+    {
+      "seed": 11,
+      "team_id": "bbmi:ncaaf:0044",
+      "team": "Iowa",
+      "title_pct": 2.6
+    },
+    {
+      "seed": 12,
+      "team_id": "bbmi:ncaaf:0014",
+      "team": "Boise State",
+      "title_pct": 0
+    }
+  ],
+  "first_round": [
+    {
+      "away": {
+        "seed": 12,
+        "team_id": "bbmi:ncaaf:0014",
+        "team": "Boise State"
+      },
+      "home": {
+        "seed": 5,
+        "team_id": "bbmi:ncaaf:0111",
+        "team": "Texas"
+      },
+      "favored_team_id": "bbmi:ncaaf:0111"
+    },
+    {
+      "away": {
+        "seed": 9,
+        "team_id": "bbmi:ncaaf:0043",
+        "team": "Indiana"
+      },
+      "home": {
+        "seed": 8,
+        "team_id": "bbmi:ncaaf:0011",
+        "team": "BYU"
+      },
+      "favored_team_id": "bbmi:ncaaf:0011"
+    },
+    {
+      "away": {
+        "seed": 11,
+        "team_id": "bbmi:ncaaf:0044",
+        "team": "Iowa"
+      },
+      "home": {
+        "seed": 6,
+        "team_id": "bbmi:ncaaf:0110",
+        "team": "Tennessee"
+      },
+      "favored_team_id": "bbmi:ncaaf:0044"
+    },
+    {
+      "away": {
+        "seed": 10,
+        "team_id": "bbmi:ncaaf:0114",
+        "team": "Texas Tech"
+      },
+      "home": {
+        "seed": 7,
+        "team_id": "bbmi:ncaaf:0063",
+        "team": "Miami (FL)"
+      },
+      "favored_team_id": "bbmi:ncaaf:0063"
+    }
+  ],
+  "validity": "Valid only while the receipt latest.json is ready, unexpired, for the expected Tuesday, and names this file path and its SHA-256."
+}

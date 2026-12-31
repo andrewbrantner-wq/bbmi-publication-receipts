@@ -2,51 +2,51 @@
   "schema_version": 1,
   "kind": "bbmi-ncaaf-publication",
   "status": "ready",
-  "checked_at": "2026-12-30T00:38:20.000Z",
-  "valid_until": "2026-12-30T01:08:20.000Z",
-  "live_verified_at": "2026-12-30T00:38:25.380Z",
+  "checked_at": "2026-12-31T16:19:05.000Z",
+  "valid_until": "2026-12-31T16:49:05.000Z",
+  "live_verified_at": "2026-12-31T16:19:10.723Z",
   "certificate": {
     "schema_version": 1,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "week_of": "2026-12-29",
     "season_week": 18,
-    "source_commit": "f53498c01a0d641031c563899218ee9e893b3a89",
+    "source_commit": "14acac8b56ca6afe28dad51b68246d5837a05af9",
     "model_version": "c35778bf960f43d64f1f0e33addd600c40b308f6e05a67e1a86b491dfe7457d8",
     "sources": {
       "rankings": {
-        "sha256_lf": "0d5098930a68e9e76abcd19f92fd341d9943fa7ab91835f1848ff44d9e9f36fa",
-        "generated_at": "2026-12-29T15:13:14Z"
+        "sha256_lf": "4cc8dfbb8d5b22db1fe1c958cde72cc747c7008a40d6127880a5c59482e9adbf",
+        "generated_at": "2026-12-31T15:13:12Z"
       },
       "season_sim": {
-        "sha256_lf": "1ebffbb32ecf89280344c062ea2d5b69735df7ab8ee823f0ee130157d1885fad",
-        "generated_at": "2026-12-29T15:13:24Z"
+        "sha256_lf": "2f150476d434bad9cb13668f005b0663bbb7da9cba736559f8c9a836b52b90be",
+        "generated_at": "2026-12-31T15:13:21Z"
       },
       "identities_sha256_lf": "bca7730e98d139cf0f4acf1f77f14c4684daab1171372daf9380cf1554b1675e"
     },
     "generation": {
-      "run_started_at": "2026-12-29T15:13:10Z",
-      "completed_at": "2026-12-29T15:13:27Z",
+      "run_started_at": "2026-12-31T15:13:05Z",
+      "completed_at": "2026-12-31T15:13:24Z",
       "rankings": "passed",
       "season_sim": "passed",
       "tripwire": "passed"
     },
     "sp_plus": {
-      "checked_at": "2026-12-30T00:38:20Z",
+      "checked_at": "2026-12-31T16:19:05Z",
       "root_table_sha256": "ad658be380780d315d14a44fdaa1b5a6706d440da1aec2baa6a85269b0e3cb34",
       "latest_table_sha256": "ad658be380780d315d14a44fdaa1b5a6706d440da1aec2baa6a85269b0e3cb34",
-      "latest_commit": "f53498c01a0d641031c563899218ee9e893b3a89",
+      "latest_commit": "14acac8b56ca6afe28dad51b68246d5837a05af9",
       "rerun_status": "not_required",
       "reason": "unchanged_values"
     },
-    "publication_id": "ncaaf-v1-5e09e3a53b7c6591f40f2615ce3fa3f8c29c2cb4b420d020502f6b37297bdc4c"
+    "publication_id": "ncaaf-v1-f4dc448b1fa0835ec20843f5fee41a320ee629dd53075a65cfdde813f52d6d4a"
   },
   "deployment": {
     "method": "independent_source_probe",
     "url": "https://www.bbmisports.com/ncaaf-exhibits-source.json",
-    "verified_at": "2026-12-30T00:38:24.477Z",
-    "rankings_sha256_lf": "0d5098930a68e9e76abcd19f92fd341d9943fa7ab91835f1848ff44d9e9f36fa",
-    "season_sim_sha256_lf": "1ebffbb32ecf89280344c062ea2d5b69735df7ab8ee823f0ee130157d1885fad",
+    "verified_at": "2026-12-31T16:19:09.839Z",
+    "rankings_sha256_lf": "4cc8dfbb8d5b22db1fe1c958cde72cc747c7008a40d6127880a5c59482e9adbf",
+    "season_sim_sha256_lf": "2f150476d434bad9cb13668f005b0663bbb7da9cba736559f8c9a836b52b90be",
     "identities_sha256_lf": "bca7730e98d139cf0f4acf1f77f14c4684daab1171372daf9380cf1554b1675e"
   },
-  "revalidated_at": "2026-12-30T00:38:25.380Z"
+  "revalidated_at": "2026-12-31T16:19:10.723Z"
 }
